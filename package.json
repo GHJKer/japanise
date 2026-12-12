@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@tesseract.js-data/jpn": "1.0.0",
+    "tesseract.js": "6.0.1"
+  },
+  "name": "jp-subtitle-reader-mvp",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check content.js && node --check ocr.js && node --check scripts/build.mjs",
+    "test:ocr": "node scripts/smoke-ocr.cjs"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "JP Subtitle Reader MVP",
+  "version": "0.2.0",
+  "description": "Recognize burned-in Japanese subtitles locally on YouTube",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "web_accessible_resources": [{
+    "resources": ["ocr.html"],
+    "matches": ["https://www.youtube.com/*"]
+  }]
+}
